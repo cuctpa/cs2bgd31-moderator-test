@@ -1,2 +1,5 @@
 [functions.verify-access]
 verify_jwt = false
+
+[functions.submit-result]
+verify_jwt = false
